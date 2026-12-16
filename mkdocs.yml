@@ -2,6 +2,11 @@ site_name: SDUT Guide
 site_description: 山东理工大学生活指北
 site_author: 喝茶部
 
+site_url: https://larkero.github.io/sdut-guide/
+repo_url: https://github.com/LarkerO/sdut-guide
+repo_name: LarkerO/sdut-guide
+edit_uri: edit/main/docs/
+
 theme:
   name: material
   language: zh
@@ -41,6 +46,7 @@ theme:
     - content.code.copy
     - content.code.annotate
     - toc.follow
+    - content.action.edit
 
 plugins:
   - search
@@ -52,7 +58,6 @@ markdown_extensions:
   - tables
   - footnotes
   - pymdownx.details
-  - pymdownx.superfences
   - pymdownx.inlinehilite
   - pymdownx.highlight:
       anchor_linenums: true
@@ -64,6 +69,21 @@ markdown_extensions:
       custom_checkbox: true
   - toc:
       permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
 
-nav:
-  - 首页: index.md
+# 省略 nav，由 MkDocs 根据 docs 下的文件和目录生成导航。
+hooks:
+  - hooks/history.py
+
+extra_css:
+  - assets/guide.css
+
+extra_javascript:
+  - assets/guide.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js

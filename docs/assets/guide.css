@@ -1,0 +1,15 @@
+[data-md-color-scheme=default] { --md-accent-fg-color: #006b68; --md-typeset-a-color: #006b68; }
+[data-md-color-scheme=slate] { --md-accent-fg-color: #63dfce; --md-typeset-a-color: #63dfce; }
+.md-header { box-shadow: 0 1px 0 var(--md-default-fg-color--lightest); }
+.md-typeset { line-height: 1.85; }
+.md-typeset h1, .md-typeset h2 { font-weight: 650; color: var(--md-default-fg-color); }
+.md-typeset h2 { border-bottom: 1px solid var(--md-default-fg-color--lightest); padding-bottom: .3em; }
+.md-typeset pre > code, .md-typeset img { border-radius: .38rem; }
+.md-typeset .arithmatex { overflow-x: auto; }
+.guide-history { margin-top: 2.4rem; padding-top: .65rem; display: flex; flex-wrap: wrap; gap: .3rem 1rem;
+  border-top: 1px solid var(--md-default-fg-color--lightest); color: var(--md-default-fg-color--light); font-size: .7rem; }
+.guide-zoom { cursor: zoom-in; }
+.guide-viewer { border: none; background: transparent; padding: 0; max-width: 95vw; max-height: 95vh; cursor: zoom-out; }
+.guide-viewer::backdrop { background: rgb(6 14 24 / 86%); }
+.guide-viewer img { display: block; max-width: 94vw; max-height: 90vh; object-fit: contain; }
+.guide-viewer button { position: fixed; right: 1rem; top: 1rem; color: white; font-size: 1.5rem; cursor: pointer; }
